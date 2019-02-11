@@ -209,3 +209,109 @@ Each supported sub-service is described in detail below
     </tr>
 </tbody>
 </table>
+
+
+<table>
+<thead>
+    <tr>
+        <th>/editModel</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <td>Edits an existing model in the metadata storage.</td>
+    </tr>
+
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Input</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td><pre> <code>
+{ 
+    "type": "object", 
+    "properties": { 
+        "modelID": { 
+            "type": "string", 
+            "description": "The model's unique ID." 
+        }, 
+        "modelParams": { 
+            "type": "object", 
+            "description": "The new model parameters." 
+        } 
+    } 
+}
+                                    </code></pre></td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td><pre><code>
+{ 
+    "modelID": "arimaModel_1", 
+    "modelParams": { 
+        "arParams": [1.7, 0.4, 0.7, 0.1], 
+        "maParams": [0.5, 0.3, 0.1, 0.1] 
+    } 
+}
+
+                                        </code></pre></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Output</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td><pre><code>
+{ 
+    type": "object", 
+    "properties": { 
+        "modelID": { 
+            "type": "string", 
+            "description": "The model's unique ID." 
+        }, 
+        "modelParams": {
+            "type": "object", 
+            "description": "The updated model parameters." 
+        } 
+    } 
+}
+                                    </code></pre></td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td><pre><code>
+{ 
+    "modelID": "arimaModel_1", 
+    "modelParams": { 
+        "arParams": [1.7, 0.4, 0.7, 0.1], 
+        "maParams": [0.5, 0.3, 0.1, 0.1] 
+    } 
+}
+                                    </code></pre></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+</tbody>
+</table>
