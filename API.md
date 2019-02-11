@@ -315,3 +315,94 @@ Each supported sub-service is described in detail below
     </tr>
 </tbody>
 </table>
+
+
+
+<table>
+<thead>
+    <tr>
+        <th>/deleteModel</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <td>Deletes a model from the metadata storage.</td>
+    </tr>
+
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Input</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td><pre> <code>
+{ 
+    "type": "object", 
+    "properties": { 
+        "modelID": { 
+            "type": "string", 
+            "description": "The unique ID of the model to delete." 
+        } 
+    } 
+}
+                                    </code></pre></td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td><pre><code>
+{
+    "modelID": "arimaModel_1"
+}
+
+                                        </code></pre></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Output</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td><pre><code>
+{ 
+    "type": "object", 
+    "properties": { 
+        "message": { 
+            "type": "string", 
+            "description": "A success or error message." 
+        } 
+    }
+}
+                                    </code></pre></td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td><pre><code>
+{
+    "message": "The model was deleted successfully."
+}
+                                    </code></pre></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+</tbody>
+</table>
