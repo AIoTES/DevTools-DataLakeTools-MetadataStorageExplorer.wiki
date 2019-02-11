@@ -13,3 +13,101 @@ The following table summarizes the web service information needed to access the 
 | Headers      | Content-Type: application/json     |
 | Sub-services |  /createModel  	<br /> /getModel <br /> /editModel <br /> /deleteModel |
 
+Each supported sub-service is described in detail below
+
+<table>
+<thead>
+    <tr>
+        <th>/createModel</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <td>Creates a new analytics model in the metadata storage. This is implicitly called when training a data analytics method.</td>
+    </tr>
+
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Input</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td><pre> <code>
+{ 
+    "type": "object", 
+    "properties": { 
+        "modelID": { 
+            "type": "string", 
+            "description": "A unique ID for the model." 
+        }, 
+        "modelParams": { 
+            "type": "object", 
+            "description": "The model parameters." 
+        } 
+    } 
+}
+                                    </code></pre></td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td><pre><code>
+{
+    "modelID": "arimaModel_1",
+    "modelParams": {
+        "arParams": [1.5, 0.3, 0.7, 0.1],
+        "maParams": [0.2, 0.3, 0.1, 0.1]
+    }
+}
+
+                                        </code></pre></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Output</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td><pre><code>
+{ 
+    "type": "object", 
+    "properties": { 
+        "message": { 
+            "type": "string", 
+            "description": "A success or error message." 
+        } 
+    } 
+}
+                                    </code></pre></td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td><pre><code>
+{
+    "message": "The model was created successfully."
+}
+                                    </code></pre></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+</tbody>
+</table>
