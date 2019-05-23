@@ -17,7 +17,10 @@ Each supported sub-service is described in detail below
 <table>
 <thead>
     <tr>
-        <th>/createModel</th>
+        <th>Create a model</th>
+    </tr>
+    <tr>
+        <th>POST /models</th>
     </tr>
 </thead>
 <tbody>
