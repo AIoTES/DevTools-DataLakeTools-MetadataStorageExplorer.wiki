@@ -10,7 +10,7 @@ The following table summarizes the web service information needed to access the 
 | -------- | -------- |
 | Base URL     | /api     |
 | Headers      | Content-Type: application/json     |
-| Sub-services |  /createModel  	<br /> /getModel <br /> /editModel <br /> /deleteModel |
+| Sub-services |  Create a model  	<br /> Get a model <br /> Get all models <br /> Edit a model <br /> Delete a model |
 
 Each supported sub-service is described in detail below
 
