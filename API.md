@@ -133,18 +133,6 @@ Each supported sub-service is described in detail below
         <td><table>
             <tbody>
                 <tr>
-                    <td>Input</td>
-                    <td>
-                        -
-                    </td>
-                </tr>
-            </tbody>
-        </table></td>
-    </tr>
-    <tr>
-        <td><table>
-            <tbody>
-                <tr>
                     <td>Output</td>
                     <td>
                         <table>
