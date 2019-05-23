@@ -181,6 +181,79 @@ Each supported sub-service is described in detail below
 <table>
 <thead>
     <tr>
+        <th>Get all models</th>
+    </tr>
+    <tr>
+        <th>GET /models</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <td>Returns the stored parameters of all stored model.</td>
+    </tr>
+
+    <tr>
+        <td><table>
+            <tbody>
+                <tr>
+                    <td>Output</td>
+                    <td>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td>JSON schema</td>
+                                    <td><pre><code>
+{ 
+    "type": "array", 
+    "items": { 
+        "type": "object", 
+        "properties": { 
+            "modelID": { 
+                "type": "string", 
+                "description": "The model's unique ID." 
+            }, 
+            "modelParams": { 
+                "type": "object", 
+                "description": "The model parameters." 
+        } 
+    } 
+}
+
+                                    </code></pre></td>
+                                </tr>
+                                <tr>
+                                    <td>JSON example</td>
+                                    <td><pre><code>
+[
+    { 
+        "modelID": "arimaModel_1", 
+        "modelParams": { 
+            "arParams": [1.5, 0.3, 0.7, 0.1], 
+            "maParams": [0.2, 0.3, 0.1, 0.1] 
+        } 
+    },{
+        "modelID": "test_model_2",
+        "modelParams": {
+            "a": 18,
+            "b": 35
+        }
+    }
+]                                    </code></pre></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table></td>
+    </tr>
+</tbody>
+</table>
+
+
+<table>
+<thead>
+    <tr>
         <th>Edit a model</th>
     </tr>
     <tr>
