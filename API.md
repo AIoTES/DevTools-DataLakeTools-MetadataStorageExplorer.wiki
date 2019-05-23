@@ -135,33 +135,7 @@ Each supported sub-service is described in detail below
                 <tr>
                     <td>Input</td>
                     <td>
-                        <table>
-                            <tbody>
-                                <tr>
-                                    <td>JSON schema</td>
-                                    <td><pre> <code>
-{ 
-    "type": "object", 
-    "properties": { 
-        "modelID": { 
-            "type": "string", 
-            "description": "The unique ID of the model to retrieve." 
-        } 
-    } 
-}
-                                    </code></pre></td>
-                                </tr>
-                                <tr>
-                                    <td>JSON example</td>
-                                    <td><pre><code>
-{
-    "modelID": "arimaModel_1"
-}
-
-                                        </code></pre></td>
-                                </tr>
-                            </tbody>
-                        </table>
+                        -
                     </td>
                 </tr>
             </tbody>
