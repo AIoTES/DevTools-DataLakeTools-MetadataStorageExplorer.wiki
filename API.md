@@ -118,7 +118,10 @@ Each supported sub-service is described in detail below
 <table>
 <thead>
     <tr>
-        <th>/getModel</th>
+        <th>Get a model</th>
+    </tr>
+    <tr>
+        <th>GET /models/{model_id}</th>
     </tr>
 </thead>
 <tbody>
@@ -216,7 +219,10 @@ Each supported sub-service is described in detail below
 <table>
 <thead>
     <tr>
-        <th>/editModel</th>
+        <th>Edit a model</th>
+    </tr>
+    <tr>
+        <th>PUT /models</th>
     </tr>
 </thead>
 <tbody>
@@ -323,7 +329,10 @@ Each supported sub-service is described in detail below
 <table>
 <thead>
     <tr>
-        <th>/deleteModel</th>
+        <th>Delete a model</th>
+    </tr>
+    <tr>
+        <th>DELETE /models/{model_id}</th>
     </tr>
 </thead>
 <tbody>
