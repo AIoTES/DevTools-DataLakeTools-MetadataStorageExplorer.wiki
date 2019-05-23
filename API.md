@@ -8,8 +8,7 @@ The following table summarizes the web service information needed to access the 
 
 | Attribute | Value |
 | -------- | -------- |
-| Base URL     | /metadataStorage     |
-| Method     | POST     |
+| Base URL     | /api     |
 | Headers      | Content-Type: application/json     |
 | Sub-services |  /createModel  	<br /> /getModel <br /> /editModel <br /> /deleteModel |
 
